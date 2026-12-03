@@ -20,7 +20,7 @@ const EDGE_PAD_PX = 2;
 function readColors(): MazeColors {
   const styles = getComputedStyle(document.documentElement);
   const read = (name: string): string => styles.getPropertyValue(name).trim();
-  return { wall: read("--line-2"), thread: read("--clay"), background: read("--paper") };
+  return { wall: read("--line-2"), thread: read("--red"), background: read("--paper") };
 }
 
 const easeOutCubic = (t: number): number => 1 - (1 - t) ** 3;
